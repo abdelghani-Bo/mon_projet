@@ -1,1 +1,2 @@
-print("Hello from mon_projet!")
+def addition(a, b):
+    return a + b
